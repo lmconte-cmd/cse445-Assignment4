@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NationalParks>
+  <NationalPark Rating="4.9">
+    <Name>Grand Canyon</Name>
+    <Phone>928-638-7496</Phone>
+    <Phone>888-297-2757</Phone>
+    <Phone>866-499-2574</Phone>
+    <Address NearestAirport="FlagStaff">
+      <Number>8</Number>
+      <Street>S Entrance Road</Street>
+      <City>Grand Canyon</City>
+      <State>AZ</State>
+      <Zip>86023</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark Rating="4.8">
+    <Name>Bryce Canyon</Name>
+    <Phone>435-834-5322</Phone>
+    <Address NearestAirport="Cedar City">
+      <Number>1</Number>
+      <Street>Highway 63</Street>
+      <City>Bryce Canyon</City>
+      <State>UT</State>
+      <Zip>84764</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark>
+    <Name>Denali</Name>
+    <Phone>907-683-9532</Phone>
+    <Phone>907-683-2294</Phone>
+    <Address NearestAirport="Fairbanks">
+      <Number>1</Number>
+      <Street>Parks Highway</Street>
+      <City>Denali Park</City>
+      <State>AK</State>
+      <Zip>99755</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark Rating="4.7">
+    <Name>Haleakala</Name>
+    <Phone>808-572-4400</Phone>
+    <Address NearestAirport="Kahului">
+      <Number>30</Number>
+      <Street>Haleakala Highway</Street>
+      <City>Kula</City>
+      <State>HI</State>
+      <Zip>96790</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark>
+    <Name>Canyonlands</Name>
+    <Phone>435-719-2313</Phone>
+    <Phone>435-719-2300</Phone>
+    <Address NearestAirport="Canyonlands Field">
+      <Number>2282</Number>
+      <Street>Resource Boulevard</Street>
+      <City>Moab</City>
+      <State>UT</State>
+      <Zip>84532</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark Rating="4.6">
+    <Name>Shenandoah</Name>
+    <Phone>540-999-3500</Phone>
+    <Address NearestAirport="Charlottesville">
+      <Number>3655</Number>
+      <Street>US Highway 211 East</Street>
+      <City>Luray</City>
+      <State>VA</State>
+      <Zip>22835</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark>
+    <Name>Badlands</Name>
+    <Phone>605-433-5361</Phone>
+    <Address NearestAirport="Rapid City">
+      <Number>25216</Number>
+      <Street>Ben Reifel Road</Street>
+      <City>Interior</City>
+      <State>SD</State>
+      <Zip>57750</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark Rating="4.7">
+    <Name>Mesa Verde</Name>
+    <Phone>970-529-4465</Phone>
+    <Phone>970-529-4631</Phone>
+    <Address NearestAirport="Cortez">
+      <Number>35853</Number>
+      <Street>Road H5</Street>
+      <City>Mancos</City>
+      <State>CO</State>
+      <Zip>81328</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark>
+    <Name>Saguaro</Name>
+    <Phone>520-733-5153</Phone>
+    <Address NearestAirport="Tucson">
+      <Number>3693</Number>
+      <Street>South Old Spanish Trail</Street>
+      <City>Tucson</City>
+      <State>AZ</State>
+      <Zip>85730</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark Rating="4.8">
+    <Name>Death Valley</Name>
+    <Phone>760-786-3200</Phone>
+    <Phone>760-786-3280</Phone>
+    <Address NearestAirport="Las Vegas">
+      <Number>328</Number>
+      <Street>Greenland Boulevard</Street>
+      <City>Death Valley</City>
+      <State>CA</State>
+      <Zip>92328</Zip>
+    </Address>
+  </NationalPark>
+  <NationalPark>
+    <Name>Mammoth Cave</Name>
+    <Phone>270-758-2180</Phone>
+    <Address NearestAirport="Louisville">
+      <Number>1</Number>
+      <Street>Mammoth Cave Parkway</Street>
+      <City>Mammoth Cave</City>
+      <State>KY</State>
+      <Zip>42259</Zip>
+    </Address>
+  </NationalPark>
+</NationalParks>
